@@ -140,3 +140,17 @@ Weekly maintenance tasks:
 * Temperature: 26✅
 
 Week 13 of the tank: This week, as soon as I got home, I took the clownfish that died last week downstairs and buried it. I buried almost all of my dead pets in that small garden. In the fish tank, I noticed that the bottom tank was very dirty with a lot of sediment and I have no idea where it came from. I tried to clean it but it would make the water very murky. The flathead shrimp that were eaten up by the goby fish in the tank also found remnants at the bottom of the tank and were living quite well.I also adjusted the wave-making, so now the sands won't all accumulate at the back. The last thing I find that the larger clownfish and the smaller ones sometimes have conflicts (in both ways), but it's not serious, maybe they are just playing around.
+
+ ## [2026.11.23 - 2026.11.29] (Week 14)
+
+Weekly maintenance tasks:
+* Water change 10% ✅
+* Salinity: 1.024✅
+* NH₃: ~0 ✅
+* NO₃: ~2 ✅
+* PO₄: ~0.1 ✅
+* KH: ~6.1✅
+* Temperature: 26✅
+
+Week 14 of the tank: This was a week worth remembering, but not in a good way. My goby died, and I still don’t know why. It was fine on Saturday morning. In the afternoon, I found it at the bottom of the tank, spinning in circles and hitting the walls. I put it in the isolated box, and it died not long after. I suspect the hammer coral or the stony coral I added the same day stung it, because the goby had always been healthy(just a bit thin since it was small and couldn’t compete for food). It had no external injuries, and my water parameters were fine. After burying the goby, I just had to move on and keep taking care of the tank. The three new corals I added this week are all really pretty, but I forgot to buy glue, so for now I can only put them on the sand. While doing a water change this week, I accidentally spill water onto the power strip and caused a short circuit that knocked out the power for the whole house. I guess I need to be more careful from now on.
+
