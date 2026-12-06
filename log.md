@@ -154,3 +154,15 @@ Weekly maintenance tasks:
 
 Week 14 of the tank: This was a week worth remembering, but not in a good way. My goby died, and I still don’t know why. It was fine on Saturday morning. In the afternoon, I found it at the bottom of the tank, spinning in circles and hitting the walls. I put it in the isolated box, and it died not long after. I suspect the hammer coral or the stony coral I added the same day stung it, because the goby had always been healthy(just a bit thin since it was small and couldn’t compete for food). It had no external injuries, and my water parameters were fine. After burying the goby, I just had to move on and keep taking care of the tank. The three new corals I added this week are all really pretty, but I forgot to buy glue, so for now I can only put them on the sand. While doing a water change this week, I accidentally spill water onto the power strip and caused a short circuit that knocked out the power for the whole house. I guess I need to be more careful from now on.
 
+ ## [2026.11.30 - 2026.12.6] (Week 15)
+
+Weekly maintenance tasks:
+* Water change 10% ✅
+* Salinity: 1.025✅
+* NH₃: ~0 ✅
+* NO₃: ~2 ✅
+* PO₄: ~0 ✅
+* KH: ~6.4✅
+* Temperature: 26✅
+
+Week 15 of the tank: This week I tried re-mounting corals for the first time. I tried to cut the zoas off with a sterilized knife and move them onto SpongeBob’s pineapple house. But the coral was too thin, so it was really hard to cut off a whole piece. After a few tries, I still managed to move two small pieces onto it. After the transplant, the corals looked pretty bad. I hope they’ll improve. This week I also bought pulsing Xenia, green star polyps, and an unknown coral. The green star polyps are honestly prettier than I expected(it’s cheap). I also got a fluorescent coral mount that can stick to the wall to hold corals. I put the hammer coral on it and it looks great.One small issue this week is one clownfish was attacking the smaller one, so I put it in the isolation box. And to keep the isolation box in place (the suction cups wouldn’t stick), I made a pretty clever setup with rubber bands and a metal rack. I hung the wavemaker and pump controllers on it, so the weight would hold the isolation box in place.
