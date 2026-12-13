@@ -166,3 +166,16 @@ Weekly maintenance tasks:
 * Temperature: 26✅
 
 Week 15 of the tank: This week I tried re-mounting corals for the first time. I tried to cut the zoas off with a sterilized knife and move them onto SpongeBob’s pineapple house. But the coral was too thin, so it was really hard to cut off a whole piece. After a few tries, I still managed to move two small pieces onto it. After the transplant, the corals looked pretty bad. I hope they’ll improve. This week I also bought pulsing Xenia, green star polyps, and an unknown coral. The green star polyps are honestly prettier than I expected(it’s cheap). I also got a fluorescent coral mount that can stick to the wall to hold corals. I put the hammer coral on it and it looks great.One small issue this week is one clownfish was attacking the smaller one, so I put it in the isolation box. And to keep the isolation box in place (the suction cups wouldn’t stick), I made a pretty clever setup with rubber bands and a metal rack. I hung the wavemaker and pump controllers on it, so the weight would hold the isolation box in place.
+
+ ## [2026.12.7 - 2026.12.13] (Week 16)
+
+Weekly maintenance tasks:
+* Water change 10% ✅
+* Salinity: 1.025✅
+* NH₃: ~0 ✅
+* NO₃: ~2 ✅
+* PO₄: ~0 ✅
+* KH: ~6.4✅
+* Temperature: 26✅
+
+Week 16 of the tank: This week I moved to a new place with heating because it’s been too cold. It’s not far, though, so I can still come back every day to take care of the tank. Last week’s zoa re-mounting plan failed — none of the transplanted zoas opened. The other corals are still doing okay. The clownfish I isolated because it was being bullied is doing well too, and the zoas I cut last week are also recovering. This week was kind of a transition week. I had too many exams these past couple of days, so I didn’t buy any new corals. We’ll see next week!
