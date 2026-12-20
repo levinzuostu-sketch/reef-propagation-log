@@ -179,3 +179,16 @@ Weekly maintenance tasks:
 * Temperature: 26✅
 
 Week 16 of the tank: This week I moved to a new place with heating because it’s been too cold. It’s not far, though, so I can still come back every day to take care of the tank. Last week’s zoa re-mounting plan failed — none of the transplanted zoas opened. The other corals are still doing okay. The clownfish I isolated because it was being bullied is doing well too, and the zoas I cut last week are also recovering. This week was kind of a transition week. I had too many exams these past couple of days, so I didn’t buy any new corals. We’ll see next week!
+
+ ## [2026.12.14 - 2026.12.20] (Week 17)
+
+Weekly maintenance tasks:
+* Water change 10% ✅
+* Salinity: 1.025✅
+* NH₃: ~0 ✅
+* NO₃: ~2 ✅
+* PO₄: ~0.1 ✅
+* KH: ~6.4✅
+* Temperature: 26✅
+
+Week 17 of the tank: This was an exciting but worrying week. First, I noticed there are clearly more amphipods in the sump. I like these little natural critters, they help clean the tank too. The corals are doing really well, especially the red ones, its tentacles have gotten especially thick. And what shocked me most was that I found the molt of the little crab I thought had died a long time ago. I noticed it’s already about 3 cm now, probably some kind of rock crab or xanthid crab, which is a serious threat to the creatures in my tank. So I spent some time and finally found it in a rock cave (the photo is a bit blurry and hard to see). This cave used to belong to my goby, looks like it’s taken over now. I’m really curious what it’s been eating to grow this big. Even though I’m reluctant, at this size it could definitely hurt or even eat my fish, so I need to figure out a trap to get it out and put it in the live rock pile in the sump
