@@ -1,6 +1,6 @@
 # reef-propagation-log
 
-Open logbook of a self-built ~50 cm marine reef tank (~160 L, sump with refugium), started July 2026. Every week I record water parameters, observations, mistakes and open questions.
+Open logbook of a self-built ~50 cm marine reef tank (~160 L, sump with refugium), started July 2026 (my first, smaller marine tank dates from about September 2025). Every week I record water parameters, observations, mistakes and open questions.
 
 ![The same tank from week 1 to week 17](docs/tank_timeline.jpg)
 
@@ -41,6 +41,9 @@ In November my leading idea was to test how reliable low-cost temperature and co
 - E01 (retired): light reduction vs nuisance algae, old tank. Uncontrolled diagnostic.
 - E02 (planned): KH of freshly mixed salt water vs tank water.
 - E03 (planned): test the NH3 kit on a sample with a known amount of ammonia.
+
+## How AI was used
+AI (Claude) assisted with planning and English drafting. The hands-on work, measurements and data are my own.
 
 ## Notes
 I am still learning how GitHub works, so the structure may change.

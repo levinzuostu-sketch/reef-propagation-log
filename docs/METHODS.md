@@ -12,6 +12,9 @@
 | kh | Carbonate hardness | Salifert kit (from week 8) | dKH |
 | water_change_pct | Share of water changed that week | - | % |
 
+## When I test
+Usually on Sunday, before the water change.
+
 ## Top-off water
 Evaporated water is replaced with water from a purified water machine.
 
@@ -23,7 +26,7 @@ Evaporated water is replaced with water from a purified water machine.
 ## Not recorded yet
 - Refractometer: brand
 - Thermometer: brand and accuracy
-- Time of day I test, and whether it is before or after the water change
+- Time of day I test
 - Smallest step each kit can show. All KH readings so far are 6.1 or 6.4, which may be just one step of the kit and not a real change
 
 ## Changes
