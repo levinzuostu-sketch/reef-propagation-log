@@ -1,18 +1,18 @@
 week,week_start,week_end,water_change_pct,salinity_sg,temp_c,nh3,no3,po4,kh,notes
 1,2026-08-24,2026-08-30,,,,,,,,setup week no data
-2,2026-08-31,2026-09-06,10,1.024,,0,,,,
-3,2026-09-07,2026-09-13,10,1.025,,0,,,,
-4,2026-09-14,2026-09-20,10,1.024,27,0,,,,
-5,2026-09-21,2026-09-27,10,1.025,27,0,,,,
-6,2026-09-28,2026-10-04,10,1.026,26,0,,,,
-7,2026-10-05,2026-10-11,10,1.025,26,0,,,,
-8,2026-10-12,2026-10-18,10,1.025,26,0,2,0,6.1,added Salifert kits
-9,2026-10-19,2026-10-25,10,1.025,26,0,2,0,6.4,
+2,2026-08-31,2026-09-06,10,1.024,,0,,,,diatoms receding; light and feeding reduced; aiptasia seen
+3,2026-09-07,2026-09-13,10,1.025,,0,,,,blue tang added; roller filter out of fleece
+4,2026-09-14,2026-09-20,10,1.024,27,0,,,,macroalgae mostly eaten; small crab molt found
+5,2026-09-21,2026-09-27,10,1.025,27,0,,,,heavy algae on glass; small crab seen; red soft coral added
+6,2026-09-28,2026-10-04,10,1.026,26,0,,,,bristleworm and unknown tube-like worm seen
+7,2026-10-05,2026-10-11,10,1.025,26,0,,,,amphipods moved in from old tank
+8,2026-10-12,2026-10-18,10,1.025,26,0,2,0,6.1,added Salifert kits; KH below expected ~8
+9,2026-10-19,2026-10-25,10,1.025,26,0,2,0,6.4,cleaner shrimp and goby added; red coral moved to lower flow and light
 10,2026-10-26,2026-11-01,,,,,,,,missing: away for school match
-11,2026-11-02,2026-11-08,10,1.025,26,0,2,0.1,6.1,first 2-week gap; auto top-off not plugged for days; goby buried 2 corals
-12,2026-11-09,2026-11-15,10,1.025,26,0,2,0,6.4,clownfish jumped out
-13,2026-11-16,2026-11-22,10,1.025,26,0,2,0.1,6.4,
-14,2026-11-23,2026-11-29,10,1.024,26,0,2,0.1,6.1,goby fish died; Three new coral added
-15,2026-11-30,2026-12-06,10,1.025,26,0,2,0,6.4,
-16,2026-12-07,2026-12-13,10,1.025,26,0,2,0,6.4,
-17,2026-12-14,2026-12-20,10,1.025,26,0,2,0.1,6.4,
+11,2026-11-02,2026-11-08,10,1.025,26,0,2,0.1,6.1,first 2-week gap; auto top-off not plugged for days; live rock exposed; goby buried 2 corals
+12,2026-11-09,2026-11-15,10,1.025,26,0,2,0,6.4,clownfish jumped out and died; cleaner shrimp molted
+13,2026-11-16,2026-11-22,10,1.025,26,0,2,0.1,6.4,sediment in sump; wavemaker adjusted
+14,2026-11-23,2026-11-29,10,1.024,26,0,2,0.1,6.1,goby died (cause unknown); 3 new corals added; water on power strip cut house power
+15,2026-11-30,2026-12-06,10,1.025,26,0,2,0,6.4,zoa cutting attempt; 3 new corals added; bullied clownfish isolated
+16,2026-12-07,2026-12-13,10,1.025,26,0,2,0,6.4,transplanted zoas did not open; other corals ok
+17,2026-12-14,2026-12-20,10,1.025,26,0,2,0.1,6.4,crab found again (~3 cm); more amphipods in sump
