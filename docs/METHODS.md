@@ -12,6 +12,9 @@
 | kh | Carbonate hardness | Salifert kit (from week 8) | dKH |
 | water_change_pct | Share of water changed that week | - | % |
 
+## Top-off water
+Evaporated water is replaced with water from a purified water machine.
+
 ## Rules
 - Empty cell = not measured. `0` = measured, and the kit showed its lowest color.
 - Notes use semicolons, not commas, so the table does not break.
