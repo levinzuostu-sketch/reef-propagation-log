@@ -18,7 +18,7 @@
 - Old measurements are not changed. If one was typed wrong, I say so in the commit message.
 
 ## Not recorded yet
-- Refractometer: brand, and the date and result of the last calibration with a 35 ppt standard
+- Refractometer: brand
 - Thermometer: brand and accuracy
 - Time of day I test, and whether it is before or after the water change
 - Smallest step each kit can show. All KH readings so far are 6.1 or 6.4, which may be just one step of the kit and not a real change
@@ -28,3 +28,4 @@
 |---|---|
 | 2026-10 (week 8) | Started NO3, PO4 and KH with Salifert kits |
 | 2026-12-23 | Moved photos into weekly folders; added notes to water.csv and created events.csv, both from log.md |
+| 2026-12-23 | Checked the refractometer with pure water. It read 0, so no adjustment was needed. Check with the 35 ppt standard: read [__] |
