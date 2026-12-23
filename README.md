@@ -1,35 +1,44 @@
 # reef-propagation-log
-*(working title — may be renamed once the research topic is locked, December 2026)*
 
-Open logbook of a self-built ~50 cm marine reef tank (~150–200 L, sump with refugium), started July 2026. Every week I record water parameters, observations, mistakes and open questions. 
+Open logbook of a self-built ~50 cm marine reef tank (~160 L, sump with refugium), started July 2026. Every week I record water parameters, observations, mistakes and open questions.
 
-## Current status — 2026-11-29
+![The same tank from week 1 to week 17](docs/tank_timeline.jpg)
+
+## Current status (2026-12-23)
 - Main tank cycling since 2026-08-12, stocked gradually from late August.
-- 13 weeks of logs in [log.md](log.md); numbers in [data/water.csv](data/water.csv).
-- 11 of the 13 weeks have measurements: week 1 was setup, and week 10 was missed (away for a school match) and left blank, not filled in.
+- 17 weeks of logs, 15 of them with measurements. Week 1 was setup. Week 10 was missed (away for a school match) and left blank, not filled in.
+- Now building an alarm system for this tank in a separate repository: [reef-monitor](https://github.com/levinzuostu-sketch/reef-monitor).
 
-## What I measure
-| Parameter | Method |
-|---|---|---|
-| Salinity | [refractometer |
-| Temperature | thermometer |
-| NH3, NO3, PO4, KH | Salifert test kits |
+## What is in here
+| Where | What |
+|---|---|
+| [log.md](log.md) | Weekly log: observations, actions, mistakes |
+| [data/water.csv](data/water.csv) | Weekly water measurements |
+| [data/events.csv](data/events.csv) | Livestock added or lost, equipment changes, incidents |
+| [photos/](photos) | Photos by week |
+| [docs/METHODS.md](docs/METHODS.md) | How each number is measured, and what is not known yet |
+| [docs/equipment.md](docs/equipment.md) | Equipment list |
 
-Limitations: kits read color bands, not exact numbers. 
+## Known limits
+- Test kits read color bands, not exact numbers.
+- NH3 has read ~0 every week. I have not yet checked the reagent against a known sample, so these zeros are not confirmed.
+- One tank with no control tank. The log can suggest causes but cannot prove them.
 
 ## Open questions
 1. KH reads 6.1–6.4, but the Red Sea salt should give ~8. Tank consumption, kit offset, or the salt?
 2. NH3 reads ~0 every week. Is the reagent actually working?
 
 ## Why monitoring matters (from my own log)
-Week 11: while I was away, the auto top-off was not plugged in for several days and the live rock was exposed. Without top-off, evaporation also raises salinity. Nobody checks the tank when I am away.
+- **Week 11:** while I was away, the auto top-off was not plugged in for several days and the live rock was exposed. Without top-off, evaporation also raises salinity.
+- **Week 14:** I spilled water on a power strip. The short circuit cut the power to the whole house.
 
-## Research direction (not locked)
-Leading candidate: how reliable are low-cost temperature and conductivity (salinity) sensors in a reef tank — error, temperature compensation and drift. Planned from December 2026: build a monitor/alarm from an online tutorial (credited in the sensor folder), then test it against reference standards. Final decision by the end of December 2026.
+## Direction
+In November my leading idea was to test how reliable low-cost temperature and conductivity sensors are in a reef tank. In December 2026 I narrowed it: the first version of [reef-monitor](https://github.com/levinzuostu-sketch/reef-monitor) covers temperature, power loss, leaks and sump level, and each part gets tested before I rely on it. Conductivity is left out for now because reliable probes are expensive and need regular calibration.
 
 ## Experiments
 - E01 (retired): light reduction vs nuisance algae, old tank. Uncontrolled diagnostic.
 - E02 (planned): KH of freshly mixed salt water vs tank water.
+- E03 (planned): test the NH3 kit on a sample with a known amount of ammonia.
 
 ## Notes
 I am still learning how GitHub works, so the structure may change.

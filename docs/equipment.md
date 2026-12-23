@@ -1,0 +1,17 @@
+# Equipment
+
+Fill in brand and model from the label or the order page.
+
+| Item | Brand / model | In use since | Notes |
+|---|---|---|---|
+| Display tank | | 2026-08 | 50 x 50 x 50 cm |
+| Sump with refugium | | 2026-08 | about 50 x 40 x 40 cm, to be measured |
+| Heater | | | 300 W, set to 26 °C, winter only |
+| Chiller | | | set to 26 °C, summer only |
+| Protein skimmer | | | |
+| Return pump | | | with controller |
+| Wavemaker | | | with controller |
+| Roller filter | | | |
+| Light | | | |
+| Auto top-off | | | float type, 15 L reservoir |
+| Salt | Red Sea | | |
