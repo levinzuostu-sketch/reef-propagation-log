@@ -9,9 +9,9 @@ Fill in brand and model from the label or the order page.
 | Heater | | | 300 W, in the sump, winter only; set to 27 °C as of 2026-12-23 |
 | Chiller | | | set to 26 °C, summer only |
 | Protein skimmer | Bubble Magus Curve A3 DC | | |
-| Return pump | | | with controller |
-| Wavemaker | | | with controller |
+| Return pump | 中科 (Zhongke) | 2026-08 | with controller |
+| Wavemaker | Jebao | 2026-08 | with controller |
 | Roller filter | | | |
-| Light | | | |
+| Light | Kassray V6, 66 W, 6 channels | | |
 | Auto top-off | | 2026-12-23 | 15 L reservoir; replaced the first one, which broke on 2026-12-21 |
 | Salt | Red Sea | | |

@@ -1,12 +1,15 @@
 # reef-propagation-log
 
-Open logbook of a self-built ~50 cm marine reef tank (~160 L, sump with refugium), started July 2026 (my first, smaller marine tank dates from about September 2025). Every week I record water parameters, observations, mistakes and open questions.
+Open logbook of my home reef tank, started in July 2026. Every week I record water parameters, observations, mistakes and open questions.
+
+- **Current tank:** self-built, ~50 cm, ~160 L, sump with refugium. Running since 2026-08-12.
+- **First tank:** a small 37.5 L marine tank, kept from about September 2025.
 
 ![The same tank from week 1 to week 17](docs/tank_timeline.jpg)
 
 ## Current status (2026-12-23)
-- Main tank cycling since 2026-08-12, stocked gradually from late August.
-- 17 weeks of logs, 15 of them with measurements. Week 1 was setup. Week 10 was missed (away for a school match) and left blank, not filled in.
+- Stocked gradually since late August.
+- 17 weeks of logs since 2026-08-24, 15 of them with measurements. Week 1 was setup. Week 10 was missed (away for a school match) and left blank, not filled in.
 - Now building an alarm system for this tank in a separate repository: [reef-monitor](https://github.com/levinzuostu-sketch/reef-monitor).
 
 ## What is in here
