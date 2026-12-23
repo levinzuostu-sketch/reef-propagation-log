@@ -2,6 +2,7 @@
 
 Every Sunday, 20-30 minutes.
 
+0. In GitHub Desktop, press Fetch origin, then Pull origin.
 1. Copy the block below to the end of `log.md`.
 2. Add one line to `data/water.csv`.
 3. If something was added, lost, changed or broken, add a line to `data/events.csv`.

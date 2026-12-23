@@ -18,6 +18,7 @@ Open logbook of a self-built ~50 cm marine reef tank (~160 L, sump with refugium
 | [photos/](photos) | Photos by week |
 | [docs/METHODS.md](docs/METHODS.md) | How each number is measured, and what is not known yet |
 | [docs/equipment.md](docs/equipment.md) | Equipment list |
+| [docs/weekly_template.md](docs/weekly_template.md) | The steps I follow every Sunday |
 
 ## Known limits
 - Test kits read color bands, not exact numbers.
@@ -31,6 +32,7 @@ Open logbook of a self-built ~50 cm marine reef tank (~160 L, sump with refugium
 ## Why monitoring matters (from my own log)
 - **Week 11:** while I was away, the auto top-off was not plugged in for several days and the live rock was exposed. Without top-off, evaporation also raises salinity.
 - **Week 14:** I spilled water on a power strip. The short circuit cut the power to the whole house.
+- **Week 18:** the auto top-off broke. I topped up by hand for two days until the new one was installed.
 
 ## Direction
 In November my leading idea was to test how reliable low-cost temperature and conductivity sensors are in a reef tank. In December 2026 I narrowed it: the first version of [reef-monitor](https://github.com/levinzuostu-sketch/reef-monitor) covers temperature, power loss, leaks and sump level, and each part gets tested before I rely on it. Conductivity is left out for now because reliable probes are expensive and need regular calibration.

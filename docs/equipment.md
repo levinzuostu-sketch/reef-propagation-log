@@ -6,7 +6,7 @@ Fill in brand and model from the label or the order page.
 |---|---|---|---|
 | Display tank | | 2026-08 | 50 x 50 x 50 cm |
 | Sump with refugium | | 2026-08 | about 50 x 40 x 40 cm, to be measured |
-| Heater | | | 300 W, set to 26 °C, winter only |
+| Heater | | | 300 W, in the sump, winter only; set to 27 °C as of 2026-12-23 |
 | Chiller | | | set to 26 °C, summer only |
 | Protein skimmer | Bubble Magus Curve A3 DC | | |
 | Return pump | | | with controller |
