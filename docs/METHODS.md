@@ -1,10 +1,8 @@
 # How I measure
 
-"Not recorded" means I have not written it down yet. I do not guess.
-
 | Column in water.csv | What it is | Tool | Unit |
 |---|---|---|---|
-| salinity_sg | Salinity as specific gravity | Refractometer | none |
+| salinity_sg | Salinity as specific gravity | Refractometer (ATC) | none |
 | temp_c | Water temperature | Thermometer | °C |
 | nh3 | Ammonia | Salifert kit | mg/L |
 | no3 | Nitrate | Salifert kit (from week 8) | mg/L |
@@ -22,12 +20,6 @@ Evaporated water is replaced with water from a purified water machine.
 - Empty cell = not measured. `0` = measured, and the kit showed its lowest color.
 - Notes use semicolons, not commas, so the table does not break.
 - Old measurements are not changed. If one was typed wrong, I say so in the commit message.
-
-## Not recorded yet
-- Refractometer: brand
-- Thermometer: brand and accuracy
-- Time of day I test
-- Smallest step each kit can show. All KH readings so far are 6.1 or 6.4, which may be just one step of the kit and not a real change
 
 ## Changes
 | Date | Change |
