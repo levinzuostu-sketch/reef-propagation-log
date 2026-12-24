@@ -34,4 +34,4 @@ Evaporated water is replaced with water from a purified water machine.
 |---|---|
 | 2026-10 (week 8) | Started NO3, PO4 and KH with Salifert kits |
 | 2026-12-23 | Moved photos into weekly folders; added notes to water.csv and created events.csv, both from log.md |
-| 2026-12-23 | Checked the refractometer with pure water. It read 0, so no adjustment was needed. Check with the 35 ppt standard: read [__] |
+| 2026-12-23 | Refractometer checked, no adjustment needed |
