@@ -224,3 +224,19 @@ Weekly maintenance tasks:
 Week 17 of the tank: This was an exciting but worrying week. First, I noticed there are clearly more amphipods in the sump. I like these little natural critters, they help clean the tank too. The corals are doing really well, especially the red ones, its tentacles have gotten especially thick. And what shocked me most was that I found the molt of the little crab I thought had died a long time ago. I noticed it’s already about 3 cm now, probably some kind of rock crab or xanthid crab, which is a serious threat to the creatures in my tank. So I spent some time and finally found it in a rock cave (the photo is a bit blurry and hard to see). This cave used to belong to my goby, looks like it’s taken over now. I’m really curious what it’s been eating to grow this big. Even though I’m reluctant, at this size it could definitely hurt or even eat my fish, so I need to figure out a trap to get it out and put it in the live rock pile in the sump
 
 📷 [Week 17 photos](photos/week17/README.md)
+
+ ## [2026.12.21 - 2026.12.27] (Week 18)
+
+Weekly maintenance tasks:
+* Water change 15% ✅
+* Salinity: 1.025✅
+* NH₃: ~0 ✅
+* NO₃: ~5 ✅
+* PO₄: ~0.1 ✅
+* KH: ~6.7✅
+* Temperature: 26✅
+
+Week 18 of the tank: This was Christmas break, so I had a lot of time. Besides the sensor, I did a lot of tank stuff this week. First, I added four fish at once: a red-lined banana goby(not sure with the name), a red firefish, a Maldives flasher wrasse, and a red dragon wrasse. My favorite is the red dragon wrasse. It keeps eating stuff off the live rock, and when it feels threatened, it dives into the sand and buries itself, that’s really interesting. As for the other fish, the red-lined banana goby is shy and still hasn’t start eat. The firefish and the Maldives flasher wrasse are living in the same hole together, with two little heads poking out(it’s pretty fun to watch).
+When I did the water change on Sunday, I checked the freshly mixed Red Sea saltwater and tested the KH. It was around 8.6, while my tank is usually between 6-7. I suspect it’s because water changes or supplementation weren’t enough to make up for consumption, or maybe I wasn’t strict enough with salinity during regular water changes and put the water in without enough salt in it. But I’ll do bigger water changes and be more careful from now on.
+The crab is confirmed now, it’s a hairy crab, covered in fuzz. My trap didn’t work, but I don’t see any signs of it hurting the fish. The goby is even living right next to it and is fine, so I’ll leave it alone for now.
+Finally, I also installed a temperature controller outlet and a battery-backup air pump that turns on automatically when the power goes out. Now I won’t have to worry next time there’s an emergency.
